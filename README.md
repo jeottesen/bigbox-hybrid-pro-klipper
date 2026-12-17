@@ -24,6 +24,29 @@ firmware. "Enable extra low-level configuration options" was turned on
 to set the hotend fan pin at start (`PH5`) as a safety measure, so the fan
 is forced on at MCU startup even before Klipper connects.
 
+## Crash logs
+
+The Pi keeps its system logs across reboots (set up 2026-12-17, after it died mid-print).
+
+- Stored in: `/var/log/journal` (binary, so read with `journalctl`, not `cat`)
+- Config: `/etc/systemd/journald.conf.d/99-persistent.conf`
+- Klipper and Moonraker logs: `~/printer_data/logs`
+
+After a crash, see the Pi's last moments:
+
+```bash
+sudo journalctl -b -1 -n 150 --no-pager
+```
+
+To set it up again after a reflash:
+
+```bash
+sudo mkdir -p /etc/systemd/journald.conf.d /var/log/journal
+printf '[Journal]\nStorage=persistent\nSystemMaxUse=200M\n' | sudo tee /etc/systemd/journald.conf.d/99-persistent.conf
+sudo systemctl restart systemd-journald
+sudo journalctl --flush
+```
+
 ## Status
 
 Actively maintained alongside the physical printer. Treat anything here as a personal reference rather than a guide, and always cross-check against your own hardware before copying config values directly.
