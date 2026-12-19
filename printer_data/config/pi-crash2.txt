@@ -1,0 +1,196 @@
+2026-12-18 17:11:27
+=== END OF BOOT -3
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: new full-speed USB device number 16 using dwc_otg
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: New USB device found, idVendor=1d50, idProduct=614e, bcdDevice= 1.00
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: Product: rp2040
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: Manufacturer: Klipper
+Dec 17 22:41:48 printer-pi kernel: usb 1-1.5: SerialNumber: 504434041879661C
+Dec 17 22:41:48 printer-pi kernel: cdc_acm 1-1.5:1.0: ttyACM3: USB ACM device
+Dec 17 22:41:48 printer-pi mtp-probe[11260]: checking bus 1, device 16: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.5"
+Dec 17 22:41:48 printer-pi mtp-probe[11260]: bus: 1, device: 16 was not an MTP device
+Dec 17 22:41:48 printer-pi mtp-probe[11262]: checking bus 1, device 16: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.5"
+Dec 17 22:41:48 printer-pi mtp-probe[11262]: bus: 1, device: 16 was not an MTP device
+Dec 17 22:41:54 printer-pi kernel: usb 1-1.5: USB disconnect, device number 16
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: new full-speed USB device number 17 using dwc_otg
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: New USB device found, idVendor=1d50, idProduct=614e, bcdDevice= 1.00
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: Product: rp2040
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: Manufacturer: Klipper
+Dec 17 22:42:12 printer-pi kernel: usb 1-1.5: SerialNumber: 504434041879661C
+Dec 17 22:42:12 printer-pi kernel: cdc_acm 1-1.5:1.0: ttyACM3: USB ACM device
+Dec 17 22:42:12 printer-pi mtp-probe[11269]: checking bus 1, device 17: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.5"
+Dec 17 22:42:12 printer-pi mtp-probe[11269]: bus: 1, device: 17 was not an MTP device
+Dec 17 22:42:12 printer-pi mtp-probe[11271]: checking bus 1, device 17: "/sys/devices/platform/soc/3f980000.usb/usb1/1-1/1-1.5"
+Dec 17 22:42:12 printer-pi mtp-probe[11271]: bus: 1, device: 17 was not an MTP device
+Dec 17 22:43:34 printer-pi python[577]: [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 192.168.10.10
+Dec 17 22:43:48 printer-pi python[577]: [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 192.168.10.10
+=== END OF BOOT -2
+Dec 17 22:42:51 printer-pi python[578]: **Requires=['system.slice', '-.mount', 'sysinit.target']
+Dec 17 22:42:51 printer-pi python[578]: **After=['basic.target', 'sysinit.target', 'systemd-journald.socket', 'system.slice', '-.mount', 'network-online.target']
+Dec 17 22:42:51 printer-pi python[578]: **SupplementaryGroups=[]
+Dec 17 22:42:51 printer-pi python[578]: **EnvironmentFiles=/home/jotaro/printer_data/systemd/klipper.env
+Dec 17 22:42:51 printer-pi python[578]: **ExecStart=/home/jotaro/klippy-env/bin/python $KLIPPER_ARGS
+Dec 17 22:42:51 printer-pi python[578]: **WorkingDirectory=/home/jotaro/klipper
+Dec 17 22:42:51 printer-pi python[578]: **FragmentPath=/etc/systemd/system/klipper.service
+Dec 17 22:42:51 printer-pi python[578]: **Description=Klipper 3D Printer Firmware SV1
+Dec 17 22:42:51 printer-pi python[578]: **User=jotaro
+Dec 17 22:42:51 printer-pi python[578]: [common.py:build_error()] - JSON-RPC Request Error - Requested Method: printer.objects.query, Code: -32601, Message: Method not found
+Dec 17 22:42:51 printer-pi python[578]: [server.py:add_log_rollover_item()] - Klipper Version: v0.14.0-17-g9ef7a5b0
+Dec 17 22:42:53 printer-pi python[578]: [klippy_connection.py:_request_initial_subscriptions()] - Webhooks Subscribed
+Dec 17 22:42:53 printer-pi python[578]: [klippy_connection.py:_request_initial_subscriptions()] - GCode Output Subscribed
+Dec 17 22:42:53 printer-pi python[578]: [job_state.py:_handle_started()] - Job state initialized: standby
+Dec 17 22:42:53 printer-pi python[578]: [klippy_connection.py:_check_ready()] - Klippy ready
+Dec 17 22:42:54 printer-pi python[578]: [data_store.py:_init_sensors()] - Configuring available sensors: ['heater_bed', 'temperature_sensor btt_eddy_mcu', 'temperature_probe btt_eddy', 'extruder']
+Dec 17 22:47:12 printer-pi systemd-timesyncd[268]: Contacted time server 216.240.36.24:123 (2.debian.pool.ntp.org).
+Dec 17 22:47:12 printer-pi systemd-timesyncd[268]: Initial clock synchronization to Thu 2026-12-17 22:47:12.375491 MST.
+Dec 17 22:47:13 printer-pi python[578]: [application.py:log_request()] - 101 GET /websocket (192.168.10.10 via 127.0.0.1) [_TRUSTED_USER_] 2.92ms
+Dec 17 22:47:13 printer-pi python[578]: [websockets.py:open()] - Websocket Opened: ID: 1868951024, Proxied: True, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36, Host Name: print.cobaltcavern.com
+Dec 17 22:47:13 printer-pi python[578]: [websockets.py:_handle_identify()] - Websocket 1868951024 Client Identified - Name: mainsail, Version: 2.19.0, Type: web
+Dec 17 22:47:18 printer-pi systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Dec 17 22:47:28 printer-pi python[578]: [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 192.168.50.12
+Dec 17 22:47:28 printer-pi python[578]: [application.py:log_request()] - 101 GET /websocket (192.168.50.12) [_TRUSTED_USER_] 2.99ms
+Dec 17 22:47:28 printer-pi python[578]: [websockets.py:open()] - Websocket Opened: ID: 1840513248, Proxied: False, User Agent: HomeAssistant/2026.12.2 aiohttp/3.14.5 Python/3.14, Host Name: printer-pi.samurai
+=== KERNEL, BOOT -1
+Dec 17 22:47:49 printer-pi kernel: brcmfmac: F1 signature read @0x18000000=0x1541a9a6
+Dec 17 22:47:49 printer-pi kernel: brcmfmac: brcmf_fw_alloc_request: using brcm/brcmfmac43430-sdio for chip BCM43430/1
+Dec 17 22:47:49 printer-pi kernel: usbcore: registered new interface driver brcmfmac
+Dec 17 22:47:49 printer-pi kernel: brcmfmac: brcmf_c_process_txcap_blob: no txcap_blob available (err=-2)
+Dec 17 22:47:49 printer-pi kernel: brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43430/1 wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+Dec 17 22:47:49 printer-pi kernel: Console: switching to colour dummy device 80x30
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f400000.hvs (ops vc4_hvs_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: Registered IR keymap rc-cec
+Dec 17 22:47:49 printer-pi kernel: rc rc0: vc4-hdmi as /devices/platform/soc/3f902000.hdmi/rc/rc0
+Dec 17 22:47:49 printer-pi kernel: input: vc4-hdmi as /devices/platform/soc/3f902000.hdmi/rc/rc0/input0
+Dec 17 22:47:49 printer-pi kernel: input: vc4-hdmi HDMI Jack as /devices/platform/soc/3f902000.hdmi/sound/card1/input1
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f902000.hdmi (ops vc4_hdmi_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f004000.txp (ops vc4_txp_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f206000.pixelvalve (ops vc4_crtc_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f207000.pixelvalve (ops vc4_crtc_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3f807000.pixelvalve (ops vc4_crtc_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: bound 3fc00000.v3d (ops vc4_v3d_ops [vc4])
+Dec 17 22:47:49 printer-pi kernel: [drm] Initialized vc4 0.0.0 for soc:gpu on minor 0
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: [drm] Cannot find any crtc or sizes
+Dec 17 22:47:49 printer-pi kernel: vc4-drm soc:gpu: [drm] Cannot find any crtc or sizes
+Dec 17 22:47:50 printer-pi kernel: Bluetooth: hci0: BCM: features 0x2e
+Dec 17 22:47:50 printer-pi kernel: Bluetooth: hci0: BCM43438A1 37.4MHz Raspberry Pi 3-0141
+Dec 17 22:47:50 printer-pi kernel: Bluetooth: hci0: BCM43430A1 (001.002.009) build 0508
+Dec 17 22:47:55 printer-pi kernel: Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+Dec 17 22:47:55 printer-pi kernel: Bluetooth: BNEP filters: protocol multicast
+Dec 17 22:47:55 printer-pi kernel: Bluetooth: BNEP socket layer initialized
+Dec 17 22:47:55 printer-pi kernel: Bluetooth: MGMT ver 1.23
+Dec 17 22:47:55 printer-pi kernel: NET: Registered PF_ALG protocol family
+Dec 17 22:47:56 printer-pi kernel: Bluetooth: RFCOMM TTY layer initialized
+Dec 17 22:47:56 printer-pi kernel: Bluetooth: RFCOMM socket layer initialized
+Dec 17 22:47:56 printer-pi kernel: Bluetooth: RFCOMM ver 1.11
+Dec 17 22:47:59 printer-pi kernel: smsc95xx 1-1.1:1.0 eth0: hardware isn't capable of remote wakeup
+Dec 17 22:47:59 printer-pi kernel: smsc95xx 1-1.1:1.0 eth0: Link is Down
+Dec 17 22:48:01 printer-pi kernel: smsc95xx 1-1.1:1.0 eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+Dec 17 22:48:04 printer-pi kernel: usb 1-1.3: USB disconnect, device number 4
+Dec 17 22:48:05 printer-pi systemd-journald[215]: File /var/log/journal/72fd2021d5694b029ef0737da889741a/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: new full-speed USB device number 7 using dwc_otg
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: New USB device found, idVendor=03eb, idProduct=204b, bcdDevice=88.88
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: New USB device strings: Mfr=1, Product=2, SerialNumber=220
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: Product: RUMBA - ATmega 2560 co
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: Manufacturer: RRD (www.ru
+Dec 17 22:48:07 printer-pi kernel: usb 1-1.3: SerialNumber: 9533335313735141A251
+Dec 17 22:48:07 printer-pi kernel: cdc_acm 1-1.3:1.0: ttyACM0: USB ACM device
+Dec 17 23:09:28 printer-pi kernel: usb 1-1.2: USB disconnect, device number 6
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: new full-speed USB device number 8 using dwc_otg
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: New USB device found, idVendor=1d50, idProduct=614e, bcdDevice= 1.00
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: Product: rp2040
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: Manufacturer: Klipper
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.2: SerialNumber: 50443404083A421C
+Dec 17 23:09:29 printer-pi kernel: cdc_acm 1-1.2:1.0: ttyACM2: USB ACM device
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: USB disconnect, device number 5
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: new full-speed USB device number 9 using dwc_otg
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: New USB device found, idVendor=1d50, idProduct=614e, bcdDevice= 1.00
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: Product: rp2040
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: Manufacturer: Klipper
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: SerialNumber: 504434041879661C
+Dec 17 23:09:29 printer-pi kernel: cdc_acm 1-1.5:1.0: ttyACM1: USB ACM device
+Dec 18 13:11:10 printer-pi kernel: usb 1-1.3: USB disconnect, device number 7
+=== TROUBLE, BOOT -1
+Dec 17 22:47:59 printer-pi kernel: smsc95xx 1-1.1:1.0 eth0: Link is Down
+Dec 17 22:48:01 printer-pi NetworkManager[487]: <info>  [1797572881.4753] device (eth0): carrier: link connected
+Dec 17 22:48:01 printer-pi NetworkManager[487]: <info>  [1797572881.4764] device (eth0): state change: unavailable -> disconnected (reason 'carrier-changed', managed-type: 'full')
+Dec 17 22:48:04 printer-pi kernel: usb 1-1.3: USB disconnect, device number 4
+Dec 17 23:09:28 printer-pi kernel: usb 1-1.2: USB disconnect, device number 6
+Dec 17 23:09:29 printer-pi kernel: usb 1-1.5: USB disconnect, device number 5
+Dec 18 13:11:10 printer-pi kernel: usb 1-1.3: USB disconnect, device number 7
+=== 16:30 ONWARDS
+Dec 18 16:56:01 printer-pi sshd-session[8461]: Accepted publickey for jotaro from 192.168.50.50 port 60038 ssh2: ED25519 SHA256:WHj48iFaKTiU4AztlmX+keFY6xuR6qNf6Vo9Hr47pxk
+Dec 18 16:56:01 printer-pi sshd-session[8461]: pam_unix(sshd:session): session opened for user jotaro(uid=1000) by jotaro(uid=0)
+Dec 18 16:56:01 printer-pi systemd-logind[466]: New session 23 of user jotaro.
+Dec 18 16:56:01 printer-pi systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+Dec 18 16:56:01 printer-pi systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+Dec 18 16:56:01 printer-pi systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+Dec 18 16:56:01 printer-pi systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+Dec 18 16:56:01 printer-pi (systemd)[8467]: pam_unix(systemd-user:session): session opened for user jotaro(uid=1000) by jotaro(uid=0)
+Dec 18 16:56:01 printer-pi systemd-logind[466]: New session 24 of user jotaro.
+Dec 18 16:56:02 printer-pi systemd[8467]: Queued start job for default target default.target.
+Dec 18 16:56:02 printer-pi systemd[8467]: Created slice app.slice - User Application Slice.
+Dec 18 16:56:02 printer-pi systemd[8467]: Reached target paths.target - Paths.
+Dec 18 16:56:02 printer-pi systemd[8467]: Reached target timers.target - Timers.
+Dec 18 16:56:02 printer-pi systemd[8467]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Dec 18 16:56:02 printer-pi systemd[8467]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Dec 18 16:56:02 printer-pi systemd[8467]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on keyboxd.socket - GnuPG public key management service.
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on pk-debconf-helper.socket - debconf communication socket.
+Dec 18 16:56:02 printer-pi systemd[8467]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Dec 18 16:56:02 printer-pi systemd[8467]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Dec 18 16:56:02 printer-pi systemd[8467]: Reached target sockets.target - Sockets.
+Dec 18 16:56:02 printer-pi systemd[8467]: Reached target basic.target - Basic System.
+Dec 18 16:56:02 printer-pi systemd[1]: Started user@1000.service - User Manager for UID 1000.
+Dec 18 16:56:02 printer-pi systemd[8467]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Dec 18 16:56:02 printer-pi systemd[8467]: Reached target default.target - Main User Target.
+Dec 18 16:56:02 printer-pi systemd[8467]: Startup finished in 980ms.
+Dec 18 16:56:02 printer-pi systemd[1]: Started session-23.scope - Session 23 of User jotaro.
+Dec 18 16:56:02 printer-pi systemd[8467]: Created slice session.slice - User Core Session Slice.
+Dec 18 16:56:02 printer-pi systemd[8467]: Starting dbus.service - D-Bus User Message Bus...
+Dec 18 16:56:02 printer-pi systemd[8467]: Started dbus.service - D-Bus User Message Bus.
+Dec 18 16:56:22 printer-pi sudo[8514]:   jotaro : TTY=pts/1 ; PWD=/home/jotaro ; USER=root ; COMMAND=/usr/bin/systemctl list-units --full -all -t service --no-legend
+Dec 18 16:56:22 printer-pi sudo[8514]: pam_unix(sudo:session): session opened for user root(uid=0) by jotaro(uid=1000)
+Dec 18 16:56:22 printer-pi sudo[8514]: pam_unix(sudo:session): session closed for user root
+Dec 18 16:58:03 printer-pi sudo[8599]:   jotaro : TTY=pts/1 ; PWD=/home/jotaro ; USER=root ; COMMAND=/usr/bin/systemctl restart klipper
+Dec 18 16:58:03 printer-pi sudo[8599]: pam_unix(sudo:session): session opened for user root(uid=0) by jotaro(uid=1000)
+Dec 18 16:58:03 printer-pi systemd[1]: Stopping klipper.service - Klipper 3D Printer Firmware SV1...
+Dec 18 16:58:03 printer-pi systemd[1]: klipper.service: Deactivated successfully.
+Dec 18 16:58:03 printer-pi systemd[1]: Stopped klipper.service - Klipper 3D Printer Firmware SV1.
+Dec 18 16:58:03 printer-pi systemd[1]: klipper.service: Consumed 37min 11.419s CPU time.
+Dec 18 16:58:03 printer-pi systemd[1]: Started klipper.service - Klipper 3D Printer Firmware SV1.
+Dec 18 16:58:03 printer-pi sudo[8599]: pam_unix(sudo:session): session closed for user root
+Dec 18 16:58:03 printer-pi sudo[8606]:   jotaro : TTY=pts/1 ; PWD=/home/jotaro ; USER=root ; COMMAND=/usr/bin/systemctl restart moonraker
+Dec 18 16:58:03 printer-pi sudo[8606]: pam_unix(sudo:session): session opened for user root(uid=0) by jotaro(uid=1000)
+Dec 18 16:58:03 printer-pi systemd[1]: Stopping moonraker.service - API Server for Klipper SV1...
+Dec 18 16:58:04 printer-pi systemd[1]: moonraker.service: Deactivated successfully.
+Dec 18 16:58:04 printer-pi systemd[1]: Stopped moonraker.service - API Server for Klipper SV1.
+Dec 18 16:58:04 printer-pi systemd[1]: moonraker.service: Consumed 32min 19.957s CPU time.
+Dec 18 16:58:04 printer-pi systemd[1]: Started moonraker.service - API Server for Klipper SV1.
+Dec 18 16:58:04 printer-pi sudo[8606]: pam_unix(sudo:session): session closed for user root
+Dec 18 16:58:07 printer-pi dbus-daemon[461]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.27' (uid=1000 pid=8619 comm="/home/jotaro/moonraker-env/bin/python /home/jotaro")
+Dec 18 16:58:07 printer-pi systemd[1]: Starting packagekit.service - PackageKit Daemon...
+Dec 18 16:58:08 printer-pi PackageKit[8686]: daemon start
+Dec 18 16:58:08 printer-pi dbus-daemon[461]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+Dec 18 16:58:08 printer-pi systemd[1]: Started packagekit.service - PackageKit Daemon.
+Dec 18 17:03:13 printer-pi PackageKit[8686]: daemon quit
+Dec 18 17:03:13 printer-pi systemd[1]: packagekit.service: Deactivated successfully.
+=== NOW
+               total        used        free      shared  buff/cache   available
+Mem:           920Mi       229Mi       530Mi       876Ki       212Mi       690Mi
+Swap:             0B          0B          0B
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             192.168.50.14/24 fe80::4687:5cb3:e7fd:154f/64 
+wlan0            DOWN           
+total 0
+lrwxrwxrwx 1 root root 13 Dec 18 17:01 usb-Klipper_rp2040_50443404083A421C-if00 -> ../../ttyACM2
+lrwxrwxrwx 1 root root 13 Dec 18 17:01 usb-Klipper_rp2040_504434041879661C-if00 -> ../../ttyACM1
+lrwxrwxrwx 1 root root 13 Dec 18 17:01 usb-RRD__www.ru_RUMBA_-_ATmega_2560_co_9533335313735141A251-if00 -> ../../ttyACM0
